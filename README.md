@@ -4,6 +4,14 @@
 
 **Arrange the deal anywhere. Verify the funds. Pay at the handover.**
 
+[![Stars](https://img.shields.io/github/stars/franciscogfsm/Shake?style=flat&color=E3B341)](https://github.com/franciscogfsm/Shake/stargazers)
+[![Licence](https://img.shields.io/github/license/franciscogfsm/Shake?style=flat&label=licence&color=A42E2B)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/franciscogfsm/Shake?style=flat&label=updated&color=2EA043)](https://github.com/franciscogfsm/Shake/commits)
+[![Top language](https://img.shields.io/github/languages/top/franciscogfsm/Shake?style=flat&color=0969DA)](https://github.com/franciscogfsm/Shake)
+[![Live](https://img.shields.io/badge/live-Stellar%20testnet-7D00FF?style=flat&logo=stellar&logoColor=white)](https://shake-lake.vercel.app/)
+
+### [Launch SHAKE](https://shake-lake.vercel.app/)
+
 Built for HackMeridian 2026 · Genesis · Stellar Composed
 
 Implementation reviewed against the local source on **26 October 2026**. Hosted features depend on deployment configuration.
@@ -515,3 +523,7 @@ The project combines its own Soroban settlement contract with eight other Stella
 **Never trust a screenshot again. Shake on it.**
 
 </div>
+
+## Licence
+
+[MIT](LICENSE) © Francisco Martins

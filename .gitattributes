@@ -1,0 +1,6 @@
+# Keep GitHub's language bar honest: these are pitch, design and video assets, not the app.
+pitchdeck/** linguist-documentation
+design/** linguist-documentation
+video/** linguist-documentation
+docs/** linguist-documentation
+tmp-pay/** linguist-documentation
